@@ -6,7 +6,7 @@ Those skills used to live here, under a `skills/fork/` bucket. They do not any m
 
 ## Why the routes stayed after the skills left
 
-A router that omits a skill the user has installed is a router that lies, in exactly the way this repo's `CLAUDE.md` warns about. The reader of `ask-matt` is a human deciding what to reach for next, and what they can reach for is decided by what they installed, not by which repository a file happens to sit in.
+A router that omits a skill the user has installed is a router that lies, in exactly the way this repo's `AGENTS.md` warns about. The reader of `ask-matt` is a human deciding what to reach for next, and what they can reach for is decided by what they installed, not by which repository a file happens to sit in.
 
 Anyone installing this fork installs it through the hub, which also carries those three skills. So the names resolve for every real reader, and the routes are accurate. Splitting the router along repository lines would make it wrong for the only audience it has.
 
