@@ -6,7 +6,7 @@ disable-model-invocation: true
 
 Implement the work described by the user in the spec or tickets on a separate worktree, based off of the current branch.
 
-If the user passes a ticket reference, fetch it from the issue tracker and state its title before starting. If the reference is ambiguous, ask.
+If the user passes a ticket reference, fetch it (and its spec, if any) from the issue tracker and state its title before starting. If the reference is ambiguous, ask.
 
 ## Claim the issue first
 
@@ -31,6 +31,6 @@ Call the Skill tool with "tdd" where possible, at pre-agreed seams.
 
 Run typechecking regularly, single test files regularly, and the full test suite once at the end.
 
-Commit your work to the current branch.
+Once done, commit your work to the current branch.
 
-Once committed, call the Skill tool with "code-review" to review the work. It reads committed work only.
+Then call the Skill tool with "code-review" to review all commits made in this session. Commit any fixes on top.
