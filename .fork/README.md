@@ -34,7 +34,7 @@ An ADR exists so a future merge conflict can be resolved on intent rather than o
 - [0003: `Related:` records the edge that does not block](./adr/0003-related-as-a-non-blocking-edge.md)
 - [0004: `/implement` closes the Chrome tabs it opened](./adr/0004-implement-closes-its-chrome-tabs.md) (superseded)
 - [0005: `ask-matt` routes to skills that live in another repo](./adr/0005-ask-matt-routes-to-skills-from-elsewhere.md)
-- [0006: `code-review` reviewers stay in their lane, and `implement` commits before it reviews](./adr/0006-code-review-reviewers-stay-in-their-lane.md)
+- [0006: `code-review` reviewers stay in their lane](./adr/0006-code-review-reviewers-stay-in-their-lane.md)
 - [0007: Tickets carry a finish line, and blocking review findings are checked](./adr/0007-finish-line-and-checked-findings.md)
 - [0008: `pr` Evidence: a before and after per changed thing, screenshots inline](./adr/0008-pr-evidence-per-change.md)
 
