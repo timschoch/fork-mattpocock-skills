@@ -37,7 +37,7 @@ An ADR exists so a future merge conflict can be resolved on intent rather than o
 - [0006: `code-review` reviewers stay in their lane](./adr/0006-code-review-reviewers-stay-in-their-lane.md)
 - [0007: Tickets carry a finish line, and blocking review findings are checked](./adr/0007-finish-line-and-checked-findings.md)
 - [0008: `pr` Evidence: a before and after per changed thing, screenshots inline](./adr/0008-pr-evidence-per-change.md)
-- [0009: `ea` names its T3 Code thread after the repo](./adr/0009-ea-names-its-thread.md)
+- [0009: `ea` names its T3 Code thread and attaches the repo's other threads](./adr/0009-ea-starts-in-t3-code.md)
 
 ## Infrastructure edits
 
